@@ -29,7 +29,7 @@
     "optimization"
   ],
   "author": "SuperInstance",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "dependencies": {
     "@superinstance/quilt-core": "^0.3.3",
     "@superinstance/quilt-ai": "^0.1.0"

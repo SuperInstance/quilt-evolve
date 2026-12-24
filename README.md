@@ -228,7 +228,7 @@ npm test
 | Package | Description |
 |---------|-------------|
 | [@superinstance/quilt-core](https://github.com/SuperInstance/quilt) | Reactive engine |
-| [@quilt/cli](https://github.com/SuperInstance/quilt) | CLI + MCP server |
+| [quilt CLI and MCP server](https://github.com/SuperInstance/quilt) | Not on npm yet; run from the repository |
 | [@superinstance/quilt-ai](https://github.com/SuperInstance/quilt-ai) | AI cells (4 providers, 8 kinds) |
 | **@superinstance/quilt-evolve** (this) | Self-improvement loops |
 | [quilt-rust](https://github.com/SuperInstance/quilt-rust) | Sync + async engine |
@@ -245,4 +245,4 @@ npm test
 
 ## License
 
-MIT
+Apache 2.0. See [LICENSE](./LICENSE).
